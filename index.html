@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YDS Pronouns (Zamirler) Kapsamlı Strateji Rehberi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .card {
+            background-color: white;
+            border-radius: 0.75rem;
+            border: 1px solid #e5e7eb;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+        .strategy-box {
+            background-color: #fefce8; /* yellow-50 */
+            border: 1px solid #fde047; /* yellow-300 */
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 0.5rem;
+        }
+        .clue { background-color: #dbeafe; color: #1e40af; padding: 2px 5px; border-radius: 4px; font-weight: 600; }
+        .example {
+            margin-top: 1rem;
+            padding: 1rem;
+            border-left: 3px solid #ccc;
+            background-color: #f9fafb;
+            border-radius: 0.5rem;
+        }
+        
+        .content-wrapper {
+            transition: max-height 0.5s ease-in-out;
+            overflow: hidden;
+            max-height: 0;
+        }
+        .content-wrapper.open {
+            max-height: 5000px; 
+        }
+        .chevron {
+            transition: transform 0.3s ease-in-out;
+        }
+        .chevron.open {
+            transform: rotate(90deg);
+        }
+        .loader {
+            border: 4px solid #f3f3f3;
+            border-radius: 50%;
+            border-top: 4px solid #3498db;
+            width: 24px;
+            height: 24px;
+            animation: spin 2s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-4xl">
+
+        <!-- Başlık -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900">Pronouns (Zamirler) Strateji Rehberi</h1>
+            <p class="mt-4 text-lg text-gray-600">YDS ve YDT için en kritik zamir yapıları, püf noktaları ve interaktif alıştırmalar.</p>
+        </header>
+
+        <!-- BÖLÜM 1: ZAMİR TÜRLERİ VE TEMEL KURALLAR -->
+        <section class="mb-12">
+            <h2 class="section-toggle text-3xl font-bold mb-2 border-l-4 border-gray-500 pl-4 flex justify-between items-center cursor-pointer" data-target="#bolum1-content">
+                <span>Bölüm 1: Zamir Türleri ve Temel Kurallar</span>
+                <svg class="chevron w-6 h-6 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </h2>
+            <div id="bolum1-content" class="content-wrapper pl-6">
+                <div class="card mt-4">
+                    <h3 class="font-bold text-sky-600 text-xl">1. Özne ve Nesne Zamirleri</h3>
+                    <ul class="list-disc list-inside mt-2 space-y-2 text-sm text-gray-700">
+                        <li><strong>Özne Zamirleri (I, you, he, she, it, we, they):</strong> Cümlede eylemi yapanı belirtir, fiilden önce gelir.</li>
+                        <li><strong>Nesne Zamirleri (me, you, him, her, it, us, them):</strong> Eylemden etkileneni belirtir, fiilden veya edattan sonra gelir.</li>
+                        <li><strong>Özel Kural:</strong> "find / make / think... + it + adjective" yapısında "it" boş nesne olarak kullanılır. (örn: I find <span class="clue">it</span> difficult to learn German.)</li>
+                        <li><strong>Özel Kural:</strong> "of" edatından sonra gelen zamir, cümlenin öznesi bile olsa nesne zamiri olmalıdır. (örn: Most of <span class="clue">them</span> are ready.)</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="font-bold text-teal-600 text-xl">2. İyelik Sıfatları ve Zamirleri</h3>
+                     <ul class="list-disc list-inside mt-2 space-y-2 text-sm text-gray-700">
+                        <li><strong>İyelik Sıfatları (my, your, his, her, its, our, their):</strong> Sahiplik belirtir ve mutlaka bir isimden önce gelir. (örn: <span class="clue">my</span> book)</li>
+                        <li><strong>İyelik Zamirleri (mine, yours, his, hers, ours, theirs):</strong> Bir ismin yerine geçer ve tek başına kullanılır. (örn: The book is <span class="clue">mine</span>.)</li>
+                        <li><strong>Vurgu:</strong> Eylemin yalnız yapıldığını vurgulamak için "on + iyelik sıfatı + own" kullanılır. (örn: on <span class="clue">my</span> own)</li>
+                    </ul>
+                </div>
+                 <div class="card">
+                    <h3 class="font-bold text-purple-600 text-xl">3. Aitlik Durumu ('s / of)</h3>
+                     <ul class="list-disc list-inside mt-2 space-y-2 text-sm text-gray-700">
+                        <li><strong>'s:</strong> Tekil ve düzensiz çoğul isimler için kullanılır. (örn: the student's book, the children's toys)</li>
+                        <li><strong>s':</strong> Düzenli çoğul isimler için kullanılır. (örn: the students' books)</li>
+                        <li><strong>of:</strong> Genellikle cansız varlıklar için kullanılır. (örn: the leg of the table)</li>
+                        <li><strong>İstisna:</strong> Kurum, ülke, şehir ve zaman ifadeleri 's alabilir. (örn: Türkiye's population, ten years' experience)</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="font-bold text-indigo-600 text-xl">4. Dönüşlü Zamirler (Reflexive Pronouns)</h3>
+                    <ul class="list-disc list-inside mt-2 space-y-2 text-sm text-gray-700">
+                        <li>Özne ve nesne aynı kişi/şey olduğunda kullanılır (myself, yourself, vb.). (örn: He taught <span class="clue">himself</span>.)</li>
+                        <li><strong>Edat Kuralı:</strong> Edat eylemden etkilenmeyi anlatıyorsa dönüşlü zamir (talking to <span class="clue">himself</span>), yer belirtiyorsa nesne zamiri kullanılır (money with <span class="clue">him</span>).</li>
+                        <li><strong>"by + reflexive pronoun":</strong> "kendi başına, yalnız" anlamına gelir. (örn: by <span class="clue">myself</span>)</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="font-bold text-rose-600 text-xl">5. Belgisiz ve Diğer Zamirler</h3>
+                     <ul class="list-disc list-inside mt-2 space-y-2 text-sm text-gray-700">
+                        <li><strong>Belgisiz Zamirler (everyone, somebody, etc.):</strong> Her zaman tekil kabul edilir ve fiilleri tekil çekimlenir.</li>
+                        <li><strong>One / Ones:</strong> Sayılabilen bir ismin tekrarını önler. "One" tekil, "ones" çoğul isimler için kullanılır.</li>
+                        <li><strong>Forms of "Other":</strong> `another` (+tekil isim), `other` (+çoğul isim), `others` (zamir), `the other` (iki şeyden diğeri), `the others` (grubun geri kalanı).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- BÖLÜM 2: DETAYLI ANLATIM VE SINAV STRATEJİLERİ -->
+        <section class="mb-12">
+            <h2 class="section-toggle text-3xl font-bold mb-2 border-l-4 border-blue-500 pl-4 flex justify-between items-center cursor-pointer" data-target="#bolum2-content">
+                <span>Bölüm 2: Detaylı Anlatım ve Sınav Stratejileri</span>
+                <svg class="chevron w-6 h-6 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </h2>
+            <div id="bolum2-content" class="content-wrapper pl-6">
+                
+                <div class="card mt-4">
+                    <h3 class="font-semibold text-xl mb-2">Strateji 1: Referans Takibi (Antecedent Agreement)</h3>
+                    <div class="example mt-2 p-3 border rounded-md bg-white">
+                        <p class="text-sm mb-2">The new <span class="font-bold">regulations</span> were complex. <span class="clue">They</span> caused a lot of confusion.</p>
+                        <p class="text-sm">✅ **Doğru:** <span class="clue">They</span> zamiri, çoğul olan "<span class="font-bold">regulations</span>" ismine gönderme yapar.</p>
+                        <p class="text-sm mt-1">❌ **Yanlış:** Cümlenin ilk kısmı "The new <span class="font-bold">regulation</span> was complex." (tekil) olsaydı, <span class="clue">They</span> zamiri kullanılamazdı. Onun yerine <span class="clue">It</span> kullanılması gerekirdi.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="font-semibold text-xl mb-2">Strateji 2: `that of` ve `those of` Tuzağı</h3>
+                    <div class="example mt-2 p-3 border rounded-md bg-white">
+                        <p class="text-sm mb-2">The <span class="font-bold">climate</span> of Turkey is different from <span class="clue">that of</span> England.</p>
+                        <p class="text-sm">✅ **Doğru:** <span class="clue">that</span> zamiri, tekil olan "<span class="font-bold">climate</span>" isminin yerine geçer.</p>
+                        <p class="text-sm mt-1">❌ **Yanlış:** Bu cümlede <span class="clue">those of</span> kullanılamaz, çünkü referans aldığı isim tekildir.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="font-semibold text-xl mb-2">Strateji 3: `other`, `another`, `the other(s)` Ayrımı</h3>
+                     <div class="example mt-2 p-3 border rounded-md bg-white">
+                        <p class="text-sm mb-2">This pen doesn't work. Please give me <span class="clue">another</span> pen.</p>
+                        <p class="text-sm">✅ **Doğru:** <span class="clue">another</span>'dan sonra tekil isim (<span class="font-bold">pen</span>) gelir.</p>
+                        <p class="text-sm mt-1">❌ **Yanlış:** <span class="clue">another</span>'dan sonra çoğul isim (<span class="font-bold">pens</span>) gelemez.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="font-semibold text-xl mb-2">Strateji 4: Belgisiz Zamirlerin Tekilliği</h3>
+                    <div class="example mt-2 p-3 border rounded-md bg-white">
+                        <p class="text-sm mb-2">Not <span class="clue">everyone</span> in the class <span class="font-bold">is</span> ready for the test.</p>
+                        <p class="text-sm">✅ **Doğru:** <span class="clue">everyone</span> zamiri ile tekil fiil (<span class="font-bold">is</span>) kullanılır.</p>
+                        <p class="text-sm mt-1">❌ **Yanlış:** <span class="clue">everyone</span> zamiri ile çoğul fiil (<span class="font-bold">are</span>) kullanılamaz.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="font-semibold text-xl mb-2">Strateji 5: İyelik Sıfatı (my) ve İyelik Zamiri (mine) Ayrımı</h3>
+                    <div class="example mt-2 p-3 border rounded-md bg-white">
+                        <p class="text-sm mb-2">The teacher praised <span class="clue">my</span> <span class="font-bold">project</span>.</p>
+                        <p class="text-sm">✅ **Doğru:** <span class="clue">my</span> sıfatından sonra <span class="font-bold">project</span> ismi gelmiştir.</p>
+                        <p class="text-sm mt-1">❌ **Yanlış:** The teacher praised <span class="clue">mine</span> <span class="font-bold">project</span>. (`mine` zamirinden sonra isim gelmez.)</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="font-semibold text-xl mb-2">Strateji 6: Karşılıklılık Zamirleri (`each other` / `one another`)</h3>
+                     <div class="example mt-2 p-3 border rounded-md bg-white">
+                        <p class="text-sm mb-2">The two leaders shook hands and looked at <span class="clue">each other</span>.</p>
+                        <p class="text-sm">✅ **Doğru:** İki liderden bahsedildiği için <span class="clue">each other</span> kullanılır.</p>
+                        <p class="text-sm mt-1">❌ **Yanlış:** All the members of the team supported <span class="clue">each other</span>. (İkiden fazla kişi için `one another` daha yaygındır.)</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="font-semibold text-xl mb-2">Strateji 7: `one` ve `ones` Kullanımı</h3>
+                     <div class="example mt-2 p-3 border rounded-md bg-white">
+                        <p class="text-sm mb-2">I need a new <span class="font-bold">pen</span>. Can you lend me <span class="clue">one</span>?</p>
+                        <p class="text-sm">✅ **Doğru:** <span class="clue">one</span>, tekil olan "<span class="font-bold">pen</span>" isminin yerine geçer.</p>
+                        <p class="text-sm mt-1">❌ **Yanlış:** I need new <span class="font-bold">pens</span>. Can you lend me <span class="clue">one</span>? (Çoğul isim için `ones` kullanılmalıydı.)</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="font-semibold text-xl mb-2">Strateji 8: `it` ve `they` Referans Hatası</h3>
+                     <div class="example mt-2 p-3 border rounded-md bg-white">
+                        <p class="text-sm mb-2">The <span class="font-bold">research</span> was extensive, and <span class="clue">it</span> revealed some surprising facts.</p>
+                        <p class="text-sm">✅ **Doğru:** Sayılamayan <span class="font-bold">research</span> ismine <span class="clue">it</span> ile gönderme yapılır.</p>
+                        <p class="text-sm mt-1">❌ **Yanlış:** The <span class="font-bold">research</span> was extensive, and <span class="clue">they</span> revealed... (Sayılamayan bir isme `they` ile gönderme yapılamaz.)</p>
+                    </div>
+                </div>
+                 <div class="card">
+                    <h3 class="font-semibold text-xl mb-2">Strateji 9: `its` ve `it's` Karışıklığı</h3>
+                     <div class="example mt-2 p-3 border rounded-md bg-white">
+                        <p class="text-sm mb-2">The company announced <span class="clue">its</span> new policy.</p>
+                        <p class="text-sm">✅ **Doğru:** Şirketin "onun" politikası. Sahiplik belirtir.</p>
+                        <p class="text-sm mt-1">❌ **Yanlış:** The company announced <span class="clue">it's</span> new policy. ("Şirket, o yeni politikadır" gibi anlamsız bir cümle oluşur.)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BÖLÜM 3: GEMINI İLE PRATİK -->
+        <section>
+            <h2 class="section-toggle text-3xl font-bold mb-2 border-l-4 border-indigo-500 pl-4 flex justify-between items-center cursor-pointer" data-target="#bolum3-content">
+                <span>✨ Bölüm 3: Gemini ile Strateji Pratiği</span>
+                <svg class="chevron w-6 h-6 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </h2>
+            <div id="bolum3-content" class="content-wrapper pl-6">
+                 <div class="card mt-4">
+                    <p class="text-center text-gray-700 mb-4">Aşağıdaki butona basarak yeni bir zamir sorusu oluşturun. Gemini, her seferinde farklı bir stratejiyi test eden bir soru hazırlayacaktır.</p>
+                    <button id="getNewQuestionBtn" class="w-full bg-indigo-600 text-white font-semibold py-2 px-4 rounded-md hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 flex items-center justify-center mb-4">
+                        Yeni Soru Getir
+                    </button>
+                    <div id="quizLoader" class="hidden mx-auto loader"></div>
+                    <div id="quiz-area" class="hidden">
+                        <div class="mb-4">
+                            <p id="questionText" class="text-base p-3 bg-gray-100 rounded-md leading-relaxed"></p>
+                        </div>
+                        <div id="optionsContainer" class="space-y-3">
+                            <!-- Seçenekler buraya gelecek -->
+                        </div>
+                    </div>
+                    <div id="evaluationResult" class="mt-6"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Accordion functionality
+        const toggles = document.querySelectorAll('.section-toggle');
+        toggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const targetId = toggle.dataset.target;
+                const targetContent = document.querySelector(targetId);
+                const chevron = toggle.querySelector('.chevron');
+                const isOpen = targetContent.classList.contains('open');
+                document.querySelectorAll('.content-wrapper.open').forEach(openContent => {
+                    if (openContent !== targetContent) {
+                        openContent.classList.remove('open');
+                        document.querySelector(`[data-target="#${openContent.id}"] .chevron`).classList.remove('open');
+                    }
+                });
+                if (!isOpen) {
+                    targetContent.classList.add('open');
+                    chevron.classList.add('open');
+                }
+            });
+        });
+
+        // --- GEMINI API ORTAK FONKSİYONU ---
+        async function callGemini(prompt, generationConfig, retries = 3, delay = 1000) {
+            const apiKey = "AIzaSyAuFtUiTGRQPMPlOXfcLr_tO--VQwLZwZE";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+            const payload = { contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig };
+            for (let i = 0; i < retries; i++) {
+                try {
+                    const response = await fetch(apiUrl, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+                    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                    const result = await response.json();
+                    if (result.candidates && result.candidates[0].content && result.candidates[0].content.parts[0]) {
+                        return JSON.parse(result.candidates[0].content.parts[0].text);
+                    } else { throw new Error('Invalid response structure from API'); }
+                } catch (error) {
+                    if (i === retries - 1) throw error;
+                    await new Promise(res => setTimeout(res, delay));
+                    delay *= 2;
+                }
+            }
+        }
+
+        // --- BÖLÜM 3: PRATİK SCRIPT ---
+        const getNewQuestionBtn = document.getElementById('getNewQuestionBtn');
+        const quizLoader = document.getElementById('quizLoader');
+        const quizArea = document.getElementById('quiz-area');
+        const questionTextEl = document.getElementById('questionText');
+        const optionsContainerEl = document.getElementById('optionsContainer');
+        const evaluationResultEl = document.getElementById('evaluationResult');
+        let quizData = {};
+
+        getNewQuestionBtn.addEventListener('click', getNewQuestion);
+
+        async function getNewQuestion() {
+            quizLoader.classList.remove('hidden');
+            quizArea.classList.add('hidden');
+            evaluationResultEl.innerHTML = '';
+            getNewQuestionBtn.disabled = true;
+
+            const topics = [
+                "Subject vs Object Pronouns", "Possessive Adjectives vs Possessive Pronouns",
+                "Reflexive Pronouns", "that of vs those of", "the forms of 'other'",
+                "Indefinite Pronoun Agreement (e.g., everyone is...)", "one vs ones"
+            ];
+            const randomTopic = topics[Math.floor(Math.random() * topics.length)];
+
+            const prompt = `Act as a YDS exam question writer. Create a difficult, YDS-style multiple-choice question that specifically tests the pronoun concept of '${randomTopic}'. The incorrect options (distractors) should be plausible but wrong for a specific grammatical reason. Your response must be a single, valid JSON object with these keys: "question" (string with '____' for the blank), "options" (an array of 4 strings), "correct_answer_index" (number 0-3), and "explanation_tr" (a string in Turkish explaining why the correct answer is correct and why the other options are wrong, referencing the specific rule for '${randomTopic}').`;
+            const generationConfig = {
+                responseMimeType: "application/json",
+                responseSchema: {
+                    type: "OBJECT",
+                    properties: {
+                        "question": { "type": "STRING" },
+                        "options": { "type": "ARRAY", "items": { "type": "STRING" } },
+                        "correct_answer_index": { "type": "NUMBER" },
+                        "explanation_tr": { "type": "STRING" }
+                    },
+                    required: ["question", "options", "correct_answer_index", "explanation_tr"]
+                }
+            };
+
+            try {
+                quizData = await callGemini(prompt, generationConfig);
+                questionTextEl.textContent = quizData.question;
+                
+                optionsContainerEl.innerHTML = '';
+                quizData.options.forEach((opt, index) => {
+                    const button = document.createElement('button');
+                    button.innerHTML = `<span class="font-bold mr-2">${String.fromCharCode(65 + index)})</span> ${opt}`;
+                    button.className = 'w-full p-3 border border-gray-300 rounded-md text-left hover:bg-gray-100 transition-colors flex items-start';
+                    button.dataset.index = index;
+                    button.addEventListener('click', checkPronounAnswer);
+                    optionsContainerEl.appendChild(button);
+                });
+
+                quizArea.classList.remove('hidden');
+            } catch (error) {
+                questionTextEl.textContent = "Soru oluşturulamadı, lütfen tekrar deneyin.";
+                quizArea.classList.remove('hidden');
+            } finally {
+                quizLoader.classList.add('hidden');
+                getNewQuestionBtn.disabled = false;
+            }
+        }
+
+        function checkPronounAnswer(event) {
+            const selectedButton = event.currentTarget;
+            const selectedIndex = parseInt(selectedButton.dataset.index);
+            
+            const allButtons = optionsContainerEl.querySelectorAll('button');
+            allButtons.forEach(btn => btn.disabled = true);
+
+            if (selectedIndex === quizData.correct_answer_index) {
+                selectedButton.classList.add('bg-green-100', 'border-green-500', 'ring-2', 'ring-green-300');
+                evaluationResultEl.innerHTML = `<div class="p-4 bg-green-50 border border-green-300 rounded-md"><h4 class="font-bold text-green-800">🎉 Doğru!</h4><p class="mt-2 text-green-700">${quizData.explanation_tr}</p></div>`;
+            } else {
+                selectedButton.classList.add('bg-red-100', 'border-red-500', 'ring-2', 'ring-red-300');
+                allButtons[quizData.correct_answer_index].classList.add('bg-green-100', 'border-green-500');
+                
+                evaluationResultEl.innerHTML = `<div class="p-4 bg-red-50 border border-red-300 rounded-md"><h4 class="font-bold text-red-800">🤔 Yanlış.</h4><p class="mt-2 text-red-700">Doğru cevap yeşil ile vurgulanmıştır. Açıklaması: ${quizData.explanation_tr}</p></div>`;
+            }
+        }
+    </script>
+</body>
+</html>
